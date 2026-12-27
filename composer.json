@@ -1,0 +1,54 @@
+{
+    "name": "gradescom/bagisto-grades-reviews",
+    "description": "Grades.com reviews for Bagisto: ask every customer for a review on Google and other review sites when an order is completed, and show a Grades.com reviews widget on your storefront.",
+    "type": "library",
+    "keywords": [
+        "bagisto",
+        "bagisto extension",
+        "bagisto reviews",
+        "grades.com",
+        "reviews",
+        "google reviews",
+        "review requests",
+        "review widget",
+        "laravel"
+    ],
+    "homepage": "https://www.grades.com",
+    "license": "MIT",
+    "authors": [
+        {"name": "Grades.com", "email": "support@grades.com", "homepage": "https://www.grades.com"}
+    ],
+    "support": {
+        "email": "support@grades.com",
+        "issues": "https://github.com/smart-sites/grades-bagisto/issues",
+        "source": "https://github.com/smart-sites/grades-bagisto"
+    },
+    "require": {
+        "php": "^8.2",
+        "gradescom/laravel-grades-reviews": "^1.0",
+        "guzzlehttp/guzzle": "^7.8",
+        "illuminate/console": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/database": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/encryption": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/http": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/queue": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/support": "^11.0 || ^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0 || ^10.0 || ^11.0",
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {"GradesCom\\Bagisto\\": "src/"}
+    },
+    "autoload-dev": {
+        "psr-4": {"GradesCom\\Bagisto\\Tests\\": "tests/"}
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["GradesCom\\Bagisto\\GradesServiceProvider"]
+        }
+    },
+    "config": {"sort-packages": true},
+    "minimum-stability": "stable"
+}
